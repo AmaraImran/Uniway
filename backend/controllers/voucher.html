@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Voucher Template</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      
+    }
+
+    .container {
+       display: flex;
+  flex-wrap: nowrap;
+  justify-content: center; /* horizontally center karega */
+  gap: 4px;
+  padding: 10px;
+  width: 100%; /* full width dena zaroori hai */
+  box-sizing: border-box;
+
+    }
+
+    .voucher {
+      border: 1px solid black;
+      padding: 10px;
+      width: 260px;
+      box-sizing: border-box;
+      font-size: 10px;
+      page-break-inside: avoid;
+    }
+
+    .voucher h2 {
+      text-align: center;
+      margin-bottom: 5px;
+      font-size: 14px;
+    }
+
+    .voucher-header {
+      text-align: center;
+      font-size: 9px;
+      margin-bottom: 6px;
+    }
+
+    .voucher-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .voucher-table td, .voucher-table th {
+      border: 1px solid black;
+      padding: 4px;
+      font-size: 9px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Repeatable Voucher Block -->
+    <div class="voucher">
+      <h2>Fee Voucher</h2>
+      <div class="voucher-header">
+        <div>MNSUA, MULTAN (OTHER INCOME)</div>
+        <div><b>May be supplied with Admission Form (1)</b></div>
+      </div>
+      <table class="voucher-table">
+        <tr><td><strong>Credit Account:</strong></td><td>{{credit_account}}</td></tr>
+        <tr><td><strong>Bank:</strong></td><td>HBL Old Shujabad Road, Multan</td></tr>
+        <tr><td><strong>Challan No:</strong></td><td>{{challanNo}}</td></tr>
+        <tr><td><strong>Issue Date:</strong></td><td>{{issuedate}}</td></tr>
+        <tr><td><strong>Due Date:</strong></td><td>{{due_date}}</td></tr>
+        <tr><td><strong>Name:</strong></td><td>{{student_name}}</td></tr>
+        <tr><td><strong>Father's Name:</strong></td><td>{{fathername}}</td></tr>
+        <tr><td><strong>Discipline:</strong></td><td>{{program}}</td></tr>
+        <tr><td><strong>Registration No:</strong></td><td>{{student_id}}</td></tr>
+        <tr><td><strong>Semester/Year:</strong></td><td>{{semester}}</td></tr>
+        <tr><td><strong>CNIC:</strong></td><td>{{cnic}}</td></tr>
+        <tr><td><strong>Cell No:</strong></td><td>{{mobile}}</td></tr>
+        <tr><td><strong>Detail of Fee:</strong></td><td>Shuttle Fee <b>Rs. 3500</b></td></tr>
+        <tr><td><strong>Late Fee (if any):</strong></td><td>Rs. 0</td></tr>
+        <tr><td><strong>Amount in Words:</strong></td><td>Three Thousand Five Hundred</td></tr>
+      </table>
+      <div class="footer">Bank Officer Signature</div>
+    </div>
+
+    <!-- Copy this block 3 more times (already below) -->
+
+    <div class="voucher">
+      <h2>Fee Voucher</h2>
+      <div class="voucher-header">
+        <div>MNSUA, MULTAN (OTHER INCOME)</div>
+        <div><b>May be supplied with Admission Form (1)</b></div>
+      </div>
+      <table class="voucher-table">
+        <tr><td><strong>Credit Account:</strong></td><td>{{credit_account}}</td></tr>
+        <tr><td><strong>Bank:</strong></td><td>HBL Old Shujabad Road, Multan</td></tr>
+        <tr><td><strong>Challan No:</strong></td><td>{{challanNo}}</td></tr>
+        <tr><td><strong>Issue Date:</strong></td><td>{{issuedate}}</td></tr>
+        <tr><td><strong>Due Date:</strong></td><td>{{due_date}}</td></tr>
+        <tr><td><strong>Name:</strong></td><td>{{student_name}}</td></tr>
+        <tr><td><strong>Father's Name:</strong></td><td>{{fathername}}</td></tr>
+        <tr><td><strong>Discipline:</strong></td><td>{{program}}</td></tr>
+        <tr><td><strong>Registration No:</strong></td><td>{{student_id}}</td></tr>
+        <tr><td><strong>Semester/Year:</strong></td><td>{{semester}}</td></tr>
+        <tr><td><strong>CNIC:</strong></td><td>{{cnic}}</td></tr>
+        <tr><td><strong>Cell No:</strong></td><td>{{mobile}}</td></tr>
+        <tr><td><strong>Detail of Fee:</strong></td><td>Shuttle Fee <b>Rs. 3500</b></td></tr>
+        <tr><td><strong>Late Fee (if any):</strong></td><td>Rs. 0</td></tr>
+        <tr><td><strong>Amount in Words:</strong></td><td>Three Thousand Five Hundred</td></tr>
+      </table>
+      <div class="footer">Bank Officer Signature</div>
+    </div>
+
+   <div class="voucher">
+      <h2>Fee Voucher</h2>
+      <div class="voucher-header">
+        <div>MNSUA, MULTAN (OTHER INCOME)</div>
+        <div><b>May be supplied with Admission Form (1)</b></div>
+      </div>
+      <table class="voucher-table">
+        <tr><td><strong>Credit Account:</strong></td><td>{{credit_account}}</td></tr>
+        <tr><td><strong>Bank:</strong></td><td>HBL Old Shujabad Road, Multan</td></tr>
+        <tr><td><strong>Challan No:</strong></td><td>{{challanNo}}</td></tr>
+        <tr><td><strong>Issue Date:</strong></td><td>{{issuedate}}</td></tr>
+        <tr><td><strong>Due Date:</strong></td><td>{{due_date}}</td></tr>
+        <tr><td><strong>Name:</strong></td><td>{{student_name}}</td></tr>
+        <tr><td><strong>Father's Name:</strong></td><td>{{fathername}}</td></tr>
+        <tr><td><strong>Discipline:</strong></td><td>{{program}}</td></tr>
+        <tr><td><strong>Registration No:</strong></td><td>{{student_id}}</td></tr>
+        <tr><td><strong>Semester/Year:</strong></td><td>{{semester}}</td></tr>
+        <tr><td><strong>CNIC:</strong></td><td>{{cnic}}</td></tr>
+        <tr><td><strong>Cell No:</strong></td><td>{{mobile}}</td></tr>
+        <tr><td><strong>Detail of Fee:</strong></td><td>Shuttle Fee <b>Rs. 3500</b></td></tr>
+        <tr><td><strong>Late Fee (if any):</strong></td><td>Rs. 0</td></tr>
+        <tr><td><strong>Amount in Words:</strong></td><td>Three Thousand Five Hundred</td></tr>
+      </table>
+      <div class="footer">Bank Officer Signature</div>
+    </div>
+
+    <div class="voucher">
+      <h2>Fee Voucher</h2>
+      <div class="voucher-header">
+        <div>MNSUA, MULTAN (OTHER INCOME)</div>
+        <div><b>May be supplied with Admission Form (1)</b></div>
+      </div>
+      <table class="voucher-table">
+        <tr><td><strong>Credit Account:</strong></td><td>{{credit_account}}</td></tr>
+        <tr><td><strong>Bank:</strong></td><td>HBL Old Shujabad Road, Multan</td></tr>
+        <tr><td><strong>Challan No:</strong></td><td>{{challanNo}}</td></tr>
+        <tr><td><strong>Issue Date:</strong></td><td>{{issuedate}}</td></tr>
+        <tr><td><strong>Due Date:</strong></td><td>{{due_date}}</td></tr>
+        <tr><td><strong>Name:</strong></td><td>{{student_name}}</td></tr>
+        <tr><td><strong>Father's Name:</strong></td><td>{{fathername}}</td></tr>
+        <tr><td><strong>Discipline:</strong></td><td>{{program}}</td></tr>
+        <tr><td><strong>Registration No:</strong></td><td>{{student_id}}</td></tr>
+        <tr><td><strong>Semester/Year:</strong></td><td>{{semester}}</td></tr>
+        <tr><td><strong>CNIC:</strong></td><td>{{cnic}}</td></tr>
+        <tr><td><strong>Cell No:</strong></td><td>{{mobile}}</td></tr>
+        <tr><td><strong>Detail of Fee:</strong></td><td>Shuttle Fee <b>Rs. 3500</b></td></tr>
+        <tr><td><strong>Late Fee (if any):</strong></td><td>Rs. 0</td></tr>
+        <tr><td><strong>Amount in Words:</strong></td><td>Three Thousand Five Hundred</td></tr>
+      </table>
+      <div class="footer">Bank Officer Signature</div>
+    </div>
+
+  </div>
+</body>
+</html>
+
+

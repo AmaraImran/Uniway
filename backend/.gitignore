@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+uploads/
+private-uploads/
+**/*service-account*.json
+**/serviceAccount*.json
+**/firebase-adminsdk*.json
+**/firebaseAdmin*.json
+controllers/public/vouchers/
+controllers/reports/*.pdf
+public/vouchers/
+controllers/profile.jpg
